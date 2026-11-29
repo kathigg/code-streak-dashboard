@@ -1,5 +1,5 @@
 {
-  "active_days": 198,
+  "active_days": 197,
   "awards": [
     {
       "active": true,
@@ -70,7 +70,7 @@
     "lines": 4023
   },
   "current_streak": 7,
-  "generated_at": "2026-11-28T18:18:35Z",
+  "generated_at": "2026-11-29T18:46:41Z",
   "languages": [
     {
       "color": "#3572A5",
@@ -82,7 +82,7 @@
       "color": "#3178c6",
       "name": "TypeScript",
       "percent": 0.0517,
-      "size": 1631415
+      "size": 1631426
     },
     {
       "color": "#DA5B0B",
@@ -94,7 +94,7 @@
       "color": "#f1e05a",
       "name": "JavaScript",
       "percent": 0.0128,
-      "size": 402803
+      "size": 402978
     },
     {
       "color": "#f34b7d",
@@ -112,7 +112,7 @@
       "color": "#8d99ae",
       "name": "Other",
       "percent": 0.0134,
-      "size": 421966
+      "size": 422123
     }
   ],
   "longest_streak": 14,
@@ -162,14 +162,14 @@
       "month": "2026-10"
     },
     {
-      "count": 214,
+      "count": 219,
       "month": "2026-11"
     }
   ],
   "source_scan": {
     "failed_repositories": 0,
     "files": 503,
-    "lines": 76262,
+    "lines": 76265,
     "repositories": 30
   },
   "tests": {
@@ -177,6 +177,6 @@
     "files": 9,
     "lines": 346
   },
-  "total_contributions": 1438,
+  "total_contributions": 1442,
   "username": "kathigg"
 }
