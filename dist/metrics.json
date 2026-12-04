@@ -1,5 +1,5 @@
 {
-  "active_days": 199,
+  "active_days": 201,
   "awards": [
     {
       "active": true,
@@ -69,19 +69,19 @@
   "comments": {
     "lines": 4036
   },
-  "current_streak": 11,
-  "generated_at": "2026-12-03T12:43:03Z",
+  "current_streak": 13,
+  "generated_at": "2026-12-04T19:15:32Z",
   "languages": [
     {
       "color": "#3572A5",
       "name": "Python",
-      "percent": 0.8672,
+      "percent": 0.8671,
       "size": 27388149
     },
     {
       "color": "#3178c6",
       "name": "TypeScript",
-      "percent": 0.0517,
+      "percent": 0.0516,
       "size": 1631426
     },
     {
@@ -111,8 +111,8 @@
     {
       "color": "#8d99ae",
       "name": "Other",
-      "percent": 0.0141,
-      "size": 445123
+      "percent": 0.0142,
+      "size": 449259
     }
   ],
   "longest_streak": 14,
@@ -162,7 +162,7 @@
       "month": "2026-11"
     },
     {
-      "count": 6,
+      "count": 9,
       "month": "2026-12"
     }
   ],
@@ -177,6 +177,6 @@
     "files": 9,
     "lines": 346
   },
-  "total_contributions": 1462,
+  "total_contributions": 1465,
   "username": "kathigg"
 }
