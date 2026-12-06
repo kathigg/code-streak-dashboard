@@ -1,5 +1,5 @@
 {
-  "active_days": 201,
+  "active_days": 203,
   "awards": [
     {
       "active": true,
@@ -26,7 +26,7 @@
       "unlocked": true
     },
     {
-      "active": false,
+      "active": true,
       "color": "#b45309",
       "subtitle": "14-day run",
       "threshold": 14,
@@ -69,8 +69,8 @@
   "comments": {
     "lines": 4036
   },
-  "current_streak": 13,
-  "generated_at": "2026-12-05T18:50:40Z",
+  "current_streak": 15,
+  "generated_at": "2026-12-06T18:47:40Z",
   "languages": [
     {
       "color": "#3572A5",
@@ -115,7 +115,7 @@
       "size": 449259
     }
   ],
-  "longest_streak": 14,
+  "longest_streak": 15,
   "monthly": [
     {
       "count": 80,
@@ -162,7 +162,7 @@
       "month": "2026-11"
     },
     {
-      "count": 11,
+      "count": 27,
       "month": "2026-12"
     }
   ],
@@ -177,6 +177,6 @@
     "files": 9,
     "lines": 346
   },
-  "total_contributions": 1467,
+  "total_contributions": 1483,
   "username": "kathigg"
 }
